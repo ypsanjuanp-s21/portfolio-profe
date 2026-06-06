@@ -1,1 +1,30 @@
-/* Aca iran los estilos */
+body {
+    background-color: #b88fca;
+    font-family: Arial, sans-serif;
+    color: #4B4453;
+    margin: 40px;
+}
+
+h1 {
+    color: #8E44AD;
+    text-align: center;
+}
+
+h2 {
+    color: #A569BD;
+    border-bottom: 2px solid #D7BDE2;
+    padding-bottom: 5px;
+}
+
+p, li {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+section {
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(142, 68, 173, 0.15);
+}
